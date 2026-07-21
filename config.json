@@ -1,0 +1,23 @@
+{
+  "ntfy": {
+    "habilitado": true,
+    "servidor": "https://ntfy.sh",
+    "topico": "alerta-intruso-unsa-p7v3k9"
+  },
+  "telegram": {
+    "habilitado": false,
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "notificar_autorizados": false,
+  "cooldown_notificacion_seg": 30,
+  "cooldown_registro_seg": 10,
+  "stream": {
+    "habilitado": true,
+    "puerto": 8080
+  },
+  "tolerancia_reconocimiento": 0.6,
+  "indice_camara": 0,
+  "carpeta_personas": "personas",
+  "carpeta_capturas": "capturas"
+}

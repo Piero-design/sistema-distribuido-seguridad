@@ -1,0 +1,24 @@
+EJECUCION RAPIDA — Sistema Distribuido de Seguridad
+====================================================
+
+1) EJECUTAR EL SISTEMA
+   macOS : doble clic en  ejecutar.command
+           (si no abre: clic derecho -> Abrir. O en Terminal: chmod +x ejecutar.command)
+   Linux : ./ejecutar.sh
+   Manual: pip3 install -r requirements.txt  &&  python3 sistema_seguridad.py
+
+2) RECIBIR ALERTAS EN EL CELULAR (30 segundos)
+   - Instalar la app gratuita "ntfy" (App Store / Google Play)
+   - En la app: +  ->  Subscribe to topic  ->  alerta-intruso-unsa-p7v3k9
+   - Probar con el boton "PROBAR NOTIFICACION PUSH" del dashboard
+   - Al detectar un rostro NO registrado llega push con la foto del intruso
+
+3) MONITOREO REMOTO (opcional)
+   - Abrir en el navegador del celular/otra PC (misma red Wi-Fi) la URL que
+     muestra el dashboard, ej:  http://192.168.1.20:8080
+
+4) REGISTRAR PERSONAS
+   - Boton "REGISTRAR NUEVO ROSTRO", o copiar foto a la carpeta personas/
+     con el nombre de la persona (ej: juan.jpg)
+
+Mas detalles: README.md
